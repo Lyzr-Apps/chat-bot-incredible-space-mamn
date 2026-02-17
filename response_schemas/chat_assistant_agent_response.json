@@ -1,0 +1,14 @@
+{
+  "agent_name": "Chat Assistant Agent",
+  "agent_id": "6994ba265fb97931995d62e5",
+  "description": "Conversational AI agent that responds to user messages naturally, maintains context across the session using memory, and provides helpful, clear answers",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string"
+  },
+  "example_response": {
+    "response": "The assistant's response message"
+  }
+}
